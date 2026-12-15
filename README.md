@@ -1,6 +1,6 @@
 # healthcare-data-builds
 
-![CI](https://github.com/GoldenJacket/healthcare-data-builds/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/zacharytwallace/healthcare-data-builds/actions/workflows/ci.yml/badge.svg)
 
 Small, self-contained healthcare data builds. Each folder runs on its own.
 
